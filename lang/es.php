@@ -1,0 +1,47 @@
+<?php
+return [
+    'title' => 'Catálogo Profesional de Hongos',
+    'search' => 'Buscar por nombre...',
+    'all_types' => 'Todos los tipos',
+    'all' => 'Todos',
+    'edible' => 'Comestible',
+    'not_edible' => 'No Comestible',
+    'not_specified' => 'No especificado',
+    'view_ficha' => 'Ver ficha',
+    'filter' => 'Filtrar',
+    'bio_prof' => 'Biografía del Profesor',
+    'about_prof' => 'El Profesor Levi Hernández Huerta es un especialista en Ingeniería en Forestación, dedicado a la enseñanza y conservación de los recursos forestales. Con amplia experiencia en manejo sustentable de ecosistemas, restauración de áreas degradadas y promoción de la biodiversidad.',
+    'about_creator_title' => 'Sobre el Creador de la Página',
+    'about_creator' => 'Hola, soy Daniela Ayala Pacheco, creadora de esta página web. Este proyecto nació de mi interés por la micología y la conservación del medio ambiente.',
+    'contact_text' => 'Puedes contactarme en:',
+    'lang_btn' => '🌐 Cambiar a Náhuatl',
+    'type_label' => 'Tipo',
+    'type_names' => [
+    '0' => 'Silvestre',
+    '1' => 'Cultivo'
+     ],
+    'type_unknown' => 'Tipo desconocido',
+    'back_admin' => 'Volver a Administrador',
+    // 👇 Traducciones para ficha del hongo
+    'back' => '⬅ Volver al catálogo',
+    'lang_btn' => '🌐 Cambiar a Náhuatl',
+    'ficha_titulo' => 'Ficha del hongo',
+    'descripcion' => 'Descripción',
+    'usos' => 'Usos',
+    'tecnicas_recoleccion' => 'Técnicas de recolección',
+    'cultivo' => 'Cultivo',
+    'conservacion' => 'Conservación',
+    'ritualidad' => 'Ritualidad',
+    'significado_local' => 'Significado Local',
+    'tipo' => 'Tipo',
+    'comestible' => 'Comestible',
+    'no_definido' => 'No definido',
+//tabs
+    'tab_descripcion' => 'Descripción',
+    'tab_usos' => 'Usos',
+    'tab_tecnicas' => 'Técnicas de recolección',
+    'tab_cultivo' => 'Cultivo',
+    'tab_conservacion' => 'Conservación',
+    'tab_ritualidad' => 'Ritualidad',
+    'tab_significado' => 'Significado Local'
+];
